@@ -1,0 +1,234 @@
+/* Kuagiza (Import) aina nzuri ya mwandiko (Font) kutoka Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+/* Kuweka mipangilio ya kuanzia kwa vitu vyote */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif; /* Tunatumia mwandiko tulioagiza */
+}
+
+/* Muonekano wa mwili wa ukurasa (body) */
+body {
+    background-color: #f8fafc; /* Rangi nyeupe iliyofifia vizuri */
+    color: #334155; /* Rangi ya maandishi inayoonekana vizuri */
+    line-height: 1.7;
+}
+
+/* --------------------
+   HEADER (Kichwa)
+   -------------------- */
+header {
+    background: linear-gradient(rgba(30, 58, 138, 0.7), rgba(30, 58, 138, 0.9)), url('images/church_hero.png');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px; /* Nafasi kubwa juu na chini */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Kivuli kwenye maandishi */
+}
+
+header p {
+    font-size: 1.3rem;
+    font-weight: 300;
+}
+
+/* --------------------
+   NAVBAR (Menyu)
+   -------------------- */
+nav {
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05); /* Kivuli chepesi chini ya menyu */
+    position: sticky; /* Kufanya menyu ibaki juu wakati wa kushuka chini */
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex; /* Kupanga link kwenye mstari mmoja kisasa */
+    justify-content: center; /* Kuziweka katikati */
+    padding: 15px 0;
+    flex-wrap: wrap; /* Ili zishuke chini kwenye simu ndogo */
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1e3a8a; /* Rangi ya bluu */
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px; /* Pembe za mviringo */
+    transition: all 0.3s ease; /* Ulaini wakati wa kubadilika rangi */
+}
+
+nav ul li a:hover {
+    background-color: #1e3a8a;
+    color: white;
+    transform: translateY(-2px); /* Kuinuka kidogo juu ukigusa */
+    box-shadow: 0 4px 6px rgba(30, 58, 138, 0.2);
+}
+
+/* --------------------
+   MAIN CONTENT (Maudhui Makuu)
+   -------------------- */
+main {
+    max-width: 1000px;
+    margin: -40px auto 40px auto; /* Kuingiza main content kidogo juu ya header */
+    padding: 40px;
+    background: white;
+    border-radius: 15px; /* Pembe za mviringo */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    position: relative; /* Kuwezesha iende juu ya header */
+    z-index: 10;
+}
+
+h2 {
+    color: #1e3a8a;
+    margin-bottom: 25px;
+    border-bottom: 4px solid #f59e0b; /* Mstari wa dhahabu chini ya kichwa */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Picha kwenye kurasa (Image Styling) */
+.page-image {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    margin: 30px 0;
+    transition: transform 0.4s ease;
+}
+
+.page-image:hover {
+    transform: scale(1.01); /* Kukuza picha kidogo sana ukipitisha mouse */
+}
+
+/* Video kwenye kurasa (Video Styling) */
+.video-container {
+    margin: 40px 0;
+    text-align: center;
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 15px;
+    border-top: 4px solid #f59e0b; /* Mstari wa dhahabu juu */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.video-container h3 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.page-video {
+    width: 100%;
+    max-width: 800px; /* Video isizidi upana huu kwenye screen kubwa */
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    outline: none;
+}
+
+/* Muundo wa gridi kwa vitu (Kama matukio na huduma) */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 6px solid #f59e0b; /* Mstari upande wa kushoto wa dhahabu */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    transition: all 0.3s ease;
+}
+
+.card h3 {
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* --------------------
+   FORM (Fomu ya Mawasiliano)
+   -------------------- */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 600px;
+}
+
+.contact-form label {
+    font-weight: 600;
+    color: #1e3a8a;
+}
+
+input, textarea {
+    padding: 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: 'Outfit', sans-serif;
+    transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.1);
+}
+
+button {
+    padding: 15px 30px;
+    background-color: #f59e0b; /* Rangi ya dhahabu */
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    align-self: flex-start; /* Inazuia button isijae ukurasa mzima */
+}
+
+button:hover {
+    background-color: #d97706; /* Rangi iliyokoza zaidi */
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(245, 158, 11, 0.3);
+}
+
+/* --------------------
+   FOOTER (Sehemu ya Chini)
+   -------------------- */
+footer {
+    background-color: #1e293b; /* Bluu nyeusi sana */
+    color: #cbd5e1;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+    font-size: 1rem;
+}
